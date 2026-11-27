@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Scoop">
+  <rect width="64" height="64" rx="16" fill="#FBF3E6"/>
+  <path d="M14 22h36" stroke="#1C140C" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M16 28 C 32 46, 32 46, 48 28" fill="none" stroke="#C45C12" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="32" cy="18" r="3.2" fill="#E8A317"/>
+</svg>

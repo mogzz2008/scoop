@@ -1,0 +1,559 @@
+{
+  "source": "Original educational passages written for Scoop, AccessED Hacks 2026. Synthetic classroom examples; no private student records.",
+  "count": 4,
+  "lessons": [
+    {
+      "id": "inspection-line",
+      "title": "The Inspection Line",
+      "kicker": "Ellis Island, 1907",
+      "subject": "U.S. History",
+      "grade": "9–10",
+      "minutes": 12,
+      "barrier": "A dense history paragraph with long sentences and academic words, assigned as homework on a shared phone.",
+      "task": "Walk the passage scoop by scoop, then use the text itself to answer the questions.",
+      "scoops": [
+        {
+          "id": "s1",
+          "text": "In 1907, more than a million people arrived at Ellis Island,",
+          "plain": "In 1907, over a million people came to Ellis Island,"
+        },
+        {
+          "id": "s2",
+          "text": "the busiest year in the station's history.",
+          "plain": "that was the station's busiest year."
+        },
+        {
+          "id": "s3",
+          "text": "After a long ocean crossing, families stepped into a vast hall",
+          "plain": "After a long trip across the ocean, families walked into a huge hall"
+        },
+        {
+          "id": "s4",
+          "text": "and formed lines for a medical inspection that often lasted only a few minutes.",
+          "plain": "and stood in line for a health check that often took only a few minutes."
+        },
+        {
+          "id": "s5",
+          "text": "Doctors watched the way a person walked, looked for signs of contagious disease,",
+          "plain": "Doctors watched how a person walked and looked for signs of a spreading illness,"
+        },
+        {
+          "id": "s6",
+          "text": "and marked a coat with chalk if a second look was needed.",
+          "plain": "and put chalk on a coat if they needed to check that person again."
+        },
+        {
+          "id": "s7",
+          "text": "A chalk mark could mean a delay, a stay in the hospital ward,",
+          "plain": "Chalk on a coat could mean waiting longer, or staying in the hospital area,"
+        },
+        {
+          "id": "s8",
+          "text": "or, in rare cases, a return to the ship.",
+          "plain": "or, rarely, being sent back to the ship."
+        },
+        {
+          "id": "s9",
+          "text": "Interpreters moved along the line so that questions about work, money, and family",
+          "plain": "Translators walked the line so questions about jobs, money, and family"
+        },
+        {
+          "id": "s10",
+          "text": "could be answered in a language a newcomer understood.",
+          "plain": "could be answered in a language a new arrival understood."
+        },
+        {
+          "id": "s11",
+          "text": "Most people were admitted within hours,",
+          "plain": "Most people were allowed in within a few hours,"
+        },
+        {
+          "id": "s12",
+          "text": "but the minutes on that floor decided whether the next chapter of a life",
+          "plain": "but those minutes decided whether a person's next chapter"
+        },
+        {
+          "id": "s13",
+          "text": "began in New York or ended at the dock.",
+          "plain": "started in New York — or stopped at the dock."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "scoop",
+          "prompt": "Which scoop tells you what a chalk mark could mean?",
+          "answer": "s7",
+          "scoopId": "s7",
+          "explain": "Scoop 7 says a chalk mark could mean a delay, a stay in the hospital ward, or — in the next scoop — a return to the ship. The meaning starts in that line."
+        },
+        {
+          "id": "q2",
+          "kind": "choice",
+          "prompt": "Why did interpreters move along the line?",
+          "choices": [
+            "To speed the medical inspection by waving people forward.",
+            "So questions could be answered in a language a newcomer understood.",
+            "To mark coats with chalk for the doctors.",
+            "To decide who would be sent back to the ship."
+          ],
+          "answer": "So questions could be answered in a language a newcomer understood.",
+          "scoopId": "s9",
+          "explain": "Scoops 9 and 10 say interpreters moved along the line so questions about work, money, and family could be answered in a language a newcomer understood."
+        },
+        {
+          "id": "q3",
+          "kind": "bank",
+          "prompt": "Most people were admitted within ______.",
+          "choices": [
+            "minutes",
+            "hours",
+            "weeks",
+            "years"
+          ],
+          "answer": "hours",
+          "scoopId": "s11",
+          "explain": "Scoop 11 says most people were admitted within hours, even though the minutes on the floor still mattered."
+        },
+        {
+          "id": "q4",
+          "kind": "order",
+          "prompt": "Put this teach-back in the order the passage supports.",
+          "cards": [
+            {
+              "id": "c1",
+              "text": "Doctors checked people quickly and sometimes marked a coat with chalk."
+            },
+            {
+              "id": "c2",
+              "text": "Families arrived after a long ocean crossing and formed lines in a vast hall."
+            },
+            {
+              "id": "c3",
+              "text": "Most people were let in within hours, but those minutes could still change a life."
+            }
+          ],
+          "answer": [
+            "c2",
+            "c1",
+            "c3"
+          ],
+          "scoopId": "s3",
+          "explain": "The passage moves from arrival and the hall, to the inspection and chalk, to the result: most were admitted, but the minutes still decided a life's next chapter."
+        }
+      ],
+      "passage": "In 1907, more than a million people arrived at Ellis Island, the busiest year in the station's history. After a long ocean crossing, families stepped into a vast hall and formed lines for a medical inspection that often lasted only a few minutes. Doctors watched the way a person walked, looked for signs of contagious disease, and marked a coat with chalk if a second look was needed. A chalk mark could mean a delay, a stay in the hospital ward, or, in rare cases, a return to the ship. Interpreters moved along the line so that questions about work, money, and family could be answered in a language a newcomer understood. Most people were admitted within hours, but the minutes on that floor decided whether the next chapter of a life began in New York or ended at the dock."
+    },
+    {
+      "id": "why-fever",
+      "title": "Why a Fever Happens",
+      "kicker": "A body, not a broken thermometer",
+      "subject": "Biology",
+      "grade": "9–10",
+      "minutes": 12,
+      "barrier": "Science text that hides a cause-and-effect chain inside long sentences and specialist nouns.",
+      "task": "Follow the chain from germ to brain to body heat, then prove each step with a scoop.",
+      "scoops": [
+        {
+          "id": "s1",
+          "text": "A fever is not the illness itself.",
+          "plain": "A fever is not the sickness. It is something the body does."
+        },
+        {
+          "id": "s2",
+          "text": "It is a controlled rise in body temperature that the brain can start when it detects an infection.",
+          "plain": "It is a planned rise in body heat that the brain can start when it notices an infection."
+        },
+        {
+          "id": "s3",
+          "text": "When immune cells find a pathogen, they release chemical messengers",
+          "plain": "When defender cells in the body find a germ, they send chemical signals"
+        },
+        {
+          "id": "s4",
+          "text": "that travel to a small region of the brain called the hypothalamus, which acts like a thermostat.",
+          "plain": "that travel to a small part of the brain called the hypothalamus. That part works like a thermostat."
+        },
+        {
+          "id": "s5",
+          "text": "The thermostat is set higher, so the body makes more heat and holds on to it —",
+          "plain": "The thermostat is turned up, so the body makes more heat and keeps it in —"
+        },
+        {
+          "id": "s6",
+          "text": "you may shiver, wrap up, and feel cold even as the thermometer climbs.",
+          "plain": "you may shake, put on blankets, and feel cold even while the thermometer goes up."
+        },
+        {
+          "id": "s7",
+          "text": "Many pathogens grow less well in that warmer range, and some immune cells work more efficiently.",
+          "plain": "Many germs grow less well in that extra heat, and some defender cells work better."
+        },
+        {
+          "id": "s8",
+          "text": "The rise is useful only up to a point.",
+          "plain": "This rise in heat helps only up to a point."
+        },
+        {
+          "id": "s9",
+          "text": "A very high fever can itself become dangerous,",
+          "plain": "A very high fever can become harmful on its own,"
+        },
+        {
+          "id": "s10",
+          "text": "which is why caregivers watch the number, the person's alertness,",
+          "plain": "so caregivers watch the temperature number, how awake and clear the person is,"
+        },
+        {
+          "id": "s11",
+          "text": "and how long the fever lasts rather than treating every extra degree as an emergency.",
+          "plain": "and how long the fever lasts, instead of treating every small rise as an emergency."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "choice",
+          "prompt": "According to the passage, a fever is —",
+          "choices": [
+            "the illness itself",
+            "a controlled rise in body temperature the brain can start",
+            "proof that the hypothalamus is damaged",
+            "always an emergency that must be stopped at once"
+          ],
+          "answer": "a controlled rise in body temperature the brain can start",
+          "scoopId": "s2",
+          "explain": "Scoops 1 and 2 say a fever is not the illness itself. It is a controlled rise in body temperature that the brain can start when it detects an infection."
+        },
+        {
+          "id": "q2",
+          "kind": "scoop",
+          "prompt": "Which scoop names the part of the brain that acts like a thermostat?",
+          "answer": "s4",
+          "scoopId": "s4",
+          "explain": "Scoop 4 says the chemical messengers travel to the hypothalamus, which acts like a thermostat."
+        },
+        {
+          "id": "q3",
+          "kind": "bank",
+          "prompt": "Many pathogens grow less well in that warmer ______.",
+          "choices": [
+            "range",
+            "season",
+            "hospital",
+            "emergency"
+          ],
+          "answer": "range",
+          "scoopId": "s7",
+          "explain": "Scoop 7 says many pathogens grow less well in that warmer range, and some immune cells work more efficiently."
+        },
+        {
+          "id": "q4",
+          "kind": "order",
+          "prompt": "Put the cause-and-effect chain in the order the passage gives.",
+          "cards": [
+            {
+              "id": "c1",
+              "text": "The hypothalamus turns the thermostat up, and the body holds more heat."
+            },
+            {
+              "id": "c2",
+              "text": "Immune cells find a pathogen and send chemical messengers to the brain."
+            },
+            {
+              "id": "c3",
+              "text": "The extra heat can slow some germs, but a very high fever can become dangerous."
+            }
+          ],
+          "answer": [
+            "c2",
+            "c1",
+            "c3"
+          ],
+          "scoopId": "s3",
+          "explain": "First the immune cells signal the brain, then the thermostat is set higher, then the passage explains both the benefit and the limit."
+        }
+      ],
+      "passage": "A fever is not the illness itself. It is a controlled rise in body temperature that the brain can start when it detects an infection. When immune cells find a pathogen, they release chemical messengers that travel to a small region of the brain called the hypothalamus, which acts like a thermostat. The thermostat is set higher, so the body makes more heat and holds on to it — you may shiver, wrap up, and feel cold even as the thermometer climbs. Many pathogens grow less well in that warmer range, and some immune cells work more efficiently. The rise is useful only up to a point. A very high fever can itself become dangerous, which is why caregivers watch the number, the person's alertness, and how long the fever lasts rather than treating every extra degree as an emergency."
+    },
+    {
+      "id": "committee-desk",
+      "title": "A Bill on the Committee Desk",
+      "kicker": "The quiet step textbooks skip",
+      "subject": "Civics",
+      "grade": "9–10",
+      "minutes": 14,
+      "barrier": "A civics process packed into one paragraph, with words like committee, chamber, and veto left undefined.",
+      "task": "Trace how a bill moves — and where most bills stop — then support each claim with a scoop.",
+      "scoops": [
+        {
+          "id": "s1",
+          "text": "In the United States, a bill does not become law the day it is written.",
+          "plain": "In the United States, a proposed law does not become a real law the day someone writes it."
+        },
+        {
+          "id": "s2",
+          "text": "A member of Congress introduces it,",
+          "plain": "A member of Congress formally presents it,"
+        },
+        {
+          "id": "s3",
+          "text": "and it is sent to a committee that specializes in that subject —",
+          "plain": "and it goes to a smaller group that focuses on that topic —"
+        },
+        {
+          "id": "s4",
+          "text": "agriculture, the judiciary, foreign affairs, or another area.",
+          "plain": "farming, the courts, other countries, or another area."
+        },
+        {
+          "id": "s5",
+          "text": "Committee members can study the bill, invite testimony, and change its language",
+          "plain": "Committee members can study the bill, ask people to speak about it, and change the wording"
+        },
+        {
+          "id": "s6",
+          "text": "before they decide whether it should go to the full chamber for a vote.",
+          "plain": "before they decide if the whole House or Senate should vote on it."
+        },
+        {
+          "id": "s7",
+          "text": "Most bills never leave committee.",
+          "plain": "Most bills never get out of committee."
+        },
+        {
+          "id": "s8",
+          "text": "That quiet step is easy to miss in a textbook diagram,",
+          "plain": "That quiet step is easy to skip past in a textbook picture,"
+        },
+        {
+          "id": "s9",
+          "text": "but it is often where a proposal is improved, delayed, or quietly stopped.",
+          "plain": "but it is often where an idea is made better, slowed down, or quietly stopped."
+        },
+        {
+          "id": "s10",
+          "text": "If the committee does send the bill forward, the chamber may debate and vote,",
+          "plain": "If the committee does send the bill on, the full House or Senate may discuss it and vote,"
+        },
+        {
+          "id": "s11",
+          "text": "and the other chamber must pass the same text.",
+          "plain": "and the other chamber must pass the exact same wording."
+        },
+        {
+          "id": "s12",
+          "text": "Only then can the president sign it, veto it,",
+          "plain": "Only then can the president sign it, reject it,"
+        },
+        {
+          "id": "s13",
+          "text": "or let it become law without a signature under the rules of the Constitution.",
+          "plain": "or let it become law without signing, following the rules in the Constitution."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "choice",
+          "prompt": "What happens to most bills, according to the passage?",
+          "choices": [
+            "They become law the day they are written.",
+            "They are signed by the president before committee review.",
+            "They never leave committee.",
+            "They skip the other chamber."
+          ],
+          "answer": "They never leave committee.",
+          "scoopId": "s7",
+          "explain": "Scoop 7 states the key fact in one short line: most bills never leave committee."
+        },
+        {
+          "id": "q2",
+          "kind": "scoop",
+          "prompt": "Which scoop says the other chamber must pass the same text?",
+          "answer": "s11",
+          "scoopId": "s11",
+          "explain": "Scoop 11 says the other chamber must pass the same text — not a different version — before the president acts."
+        },
+        {
+          "id": "q3",
+          "kind": "bank",
+          "prompt": "Only then can the president sign it, ______ it, or let it become law without a signature.",
+          "choices": [
+            "veto",
+            "ignore",
+            "rewrite",
+            "inspect"
+          ],
+          "answer": "veto",
+          "scoopId": "s12",
+          "explain": "Scoops 12 and 13 list three presidential options: sign, veto, or let the bill become law without a signature, under the Constitution's rules."
+        },
+        {
+          "id": "q4",
+          "kind": "order",
+          "prompt": "Teach the path of a bill in the order the passage uses.",
+          "cards": [
+            {
+              "id": "c1",
+              "text": "If it leaves committee, both chambers must pass the same text, and then the president can act."
+            },
+            {
+              "id": "c2",
+              "text": "A member of Congress introduces the bill, and a committee studies it."
+            },
+            {
+              "id": "c3",
+              "text": "Most bills never leave that committee desk."
+            }
+          ],
+          "answer": [
+            "c2",
+            "c3",
+            "c1"
+          ],
+          "scoopId": "s2",
+          "explain": "The passage starts with introduction and committee work, stresses that most bills stop there, and only then describes debate, the other chamber, and the president."
+        }
+      ],
+      "passage": "In the United States, a bill does not become law the day it is written. A member of Congress introduces it, and it is sent to a committee that specializes in that subject — agriculture, the judiciary, foreign affairs, or another area. Committee members can study the bill, invite testimony, and change its language before they decide whether it should go to the full chamber for a vote. Most bills never leave committee. That quiet step is easy to miss in a textbook diagram, but it is often where a proposal is improved, delayed, or quietly stopped. If the committee does send the bill forward, the chamber may debate and vote, and the other chamber must pass the same text. Only then can the president sign it, veto it, or let it become law without a signature under the rules of the Constitution."
+    },
+    {
+      "id": "moon-face",
+      "title": "Why We See One Face of the Moon",
+      "kicker": "Not because it sits still",
+      "subject": "Earth science",
+      "grade": "8–10",
+      "minutes": 12,
+      "barrier": "A science misconception (the far side is always dark) wrapped in formal phrasing.",
+      "task": "Correct the everyday idea with evidence from the passage, scoop by scoop.",
+      "scoops": [
+        {
+          "id": "s1",
+          "text": "The Moon always shows Earth roughly the same face.",
+          "plain": "From Earth, we almost always see the same side of the Moon."
+        },
+        {
+          "id": "s2",
+          "text": "That is not because the Moon sits still.",
+          "plain": "That is not because the Moon is not moving."
+        },
+        {
+          "id": "s3",
+          "text": "It is because the Moon rotates on its axis in about the same time it takes to orbit Earth —",
+          "plain": "It is because the Moon turns around once in about the same time it takes to go around Earth —"
+        },
+        {
+          "id": "s4",
+          "text": "a state called tidal locking.",
+          "plain": "this matching of times is called tidal locking."
+        },
+        {
+          "id": "s5",
+          "text": "Early in the solar system's history, Earth's gravity raised tidal bulges in the Moon's rocky body.",
+          "plain": "Early in the solar system's history, Earth's pull stretched the Moon's rock into slight bulges."
+        },
+        {
+          "id": "s6",
+          "text": "Those bulges were pulled slightly ahead of, or behind, the line between the two worlds,",
+          "plain": "Those bulges were pulled a little in front of, or behind, the line between Earth and the Moon,"
+        },
+        {
+          "id": "s7",
+          "text": "and the resulting torque slowed the Moon's spin",
+          "plain": "and that twist slowed the Moon's turning"
+        },
+        {
+          "id": "s8",
+          "text": "until the same side stayed pointed toward us.",
+          "plain": "until the same side kept pointing toward us."
+        },
+        {
+          "id": "s9",
+          "text": "The far side is not permanently dark; it receives sunlight in turn as the Moon goes around Earth.",
+          "plain": "The far side is not always dark. It gets sunlight too, in turn, as the Moon goes around Earth."
+        },
+        {
+          "id": "s10",
+          "text": "We simply do not see it from the ground.",
+          "plain": "We just cannot see it from the ground."
+        },
+        {
+          "id": "s11",
+          "text": "Spacecraft have photographed that hidden hemisphere,",
+          "plain": "Spacecraft have taken pictures of that hidden half,"
+        },
+        {
+          "id": "s12",
+          "text": "which is more heavily cratered and looks different from the familiar man-in-the-moon face.",
+          "plain": "which has more craters and looks different from the familiar face people see from Earth."
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "choice",
+          "prompt": "Why does the Moon show Earth roughly the same face?",
+          "choices": [
+            "Because the Moon sits still.",
+            "Because the far side is permanently dark.",
+            "Because the Moon rotates once in about the same time it takes to orbit Earth.",
+            "Because spacecraft keep that face pointed toward us."
+          ],
+          "answer": "Because the Moon rotates once in about the same time it takes to orbit Earth.",
+          "scoopId": "s3",
+          "explain": "Scoops 2–4 say the Moon does not sit still. It rotates on its axis in about the same time it takes to orbit Earth — tidal locking."
+        },
+        {
+          "id": "q2",
+          "kind": "scoop",
+          "prompt": "Which scoop corrects the idea that the far side is always dark?",
+          "answer": "s9",
+          "scoopId": "s9",
+          "explain": "Scoop 9 says the far side is not permanently dark; it receives sunlight in turn as the Moon goes around Earth."
+        },
+        {
+          "id": "q3",
+          "kind": "bank",
+          "prompt": "The matching of the Moon's spin and orbit is called tidal ______.",
+          "choices": [
+            "locking",
+            "wave",
+            "eclipse",
+            "crater"
+          ],
+          "answer": "locking",
+          "scoopId": "s4",
+          "explain": "Scoop 4 names the state: tidal locking."
+        },
+        {
+          "id": "q4",
+          "kind": "order",
+          "prompt": "Teach the idea in the order the passage builds it.",
+          "cards": [
+            {
+              "id": "c1",
+              "text": "The far side still gets sunlight; we just cannot see it from the ground."
+            },
+            {
+              "id": "c2",
+              "text": "Earth's gravity raised bulges that slowly changed the Moon's spin."
+            },
+            {
+              "id": "c3",
+              "text": "We see one face because the Moon's spin and orbit take about the same time."
+            }
+          ],
+          "answer": [
+            "c3",
+            "c2",
+            "c1"
+          ],
+          "scoopId": "s1",
+          "explain": "The passage first states the observation and the matched times, then explains the torque that caused it, then corrects the 'dark side' idea."
+        }
+      ],
+      "passage": "The Moon always shows Earth roughly the same face. That is not because the Moon sits still. It is because the Moon rotates on its axis in about the same time it takes to orbit Earth — a state called tidal locking. Early in the solar system's history, Earth's gravity raised tidal bulges in the Moon's rocky body. Those bulges were pulled slightly ahead of, or behind, the line between the two worlds, and the resulting torque slowed the Moon's spin until the same side stayed pointed toward us. The far side is not permanently dark; it receives sunlight in turn as the Moon goes around Earth. We simply do not see it from the ground. Spacecraft have photographed that hidden hemisphere, which is more heavily cratered and looks different from the familiar man-in-the-moon face."
+    }
+  ]
+}

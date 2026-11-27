@@ -1,0 +1,13 @@
+node_modules/
+video/work/
+video/frames/
+video/norm/
+video/*.webm
+video/*.wav
+video/*.mp3
+*.log
+.DS_Store
+.cache/
+coverage/
+video/*.mp4
+!video/keyframes/

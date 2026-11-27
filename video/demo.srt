@@ -1,0 +1,80 @@
+1
+00:00:00,300 --> 00:00:05,600
+[Title] Scoop — the assigned page, one breath at a time. For the student who has fifteen minutes on a shared phone, often with no Wi-Fi. No account · Works offline · Keyboard first · Free & open source.
+
+2
+00:00:05,600 --> 00:00:13,400
+[Before] A wall of text. Meet Amira: 14, still learning English, reading on her family's phone in a building with no Wi-Fi. One long sentence and three academic words — and the homework stops.
+
+3
+00:00:13,400 --> 00:00:19,500
+After: Scoop loads once, then works with no network — no account, nothing uploaded.
+
+4
+00:00:19,500 --> 00:00:27,100
+Four original classroom passages ship with human-written plain lines and practice questions.
+
+5
+00:00:27,100 --> 00:00:30,300
+Each long sentence becomes breath-sized scoops — the U-shaped underline teachers draw on paper.
+
+6
+00:00:30,300 --> 00:00:35,900
+Fully keyboard driven: → moves to the next scoop and a screen reader hears “Scoop 2 of 13”.
+
+7
+00:00:35,900 --> 00:00:42,500
+Tap an academic word for a short, kind definition — no dictionary detour.
+
+8
+00:00:42,500 --> 00:00:47,800
+Press P for a human-written plain-language line under the original — the original never disappears.
+
+9
+00:00:47,800 --> 00:00:50,500
+Press H to flag a scoop that is still hard — it goes to the teacher trail.
+
+10
+00:00:50,500 --> 00:01:09,400
+Reading preferences: larger text, AAA high contrast, extra spacing, reduced motion, sound cues with mute.
+
+11
+00:01:09,400 --> 00:01:18,800
+Practice keeps the passage in view: prove each answer from the page, not from memory.
+
+12
+00:01:18,800 --> 00:01:37,500
+Feedback names the exact scoop that supports the answer — four question types, including teach-back order.
+
+13
+00:01:37,500 --> 00:01:47,700
+Teach-back: put the events in order — the way a student would explain it to a friend.
+
+14
+00:01:47,700 --> 00:01:55,300
+The trail is a plain note — score, hard scoops, words opened — to copy to a teacher. Saved only on this device.
+
+15
+00:01:55,300 --> 00:02:17,000
+Tonight's page isn't bundled? Paste it. Scoop phrases it and flags academic words — honestly labeled as help, not a rewrite.
+
+16
+00:02:17,000 --> 00:02:18,700
+Now the Wi-Fi drops. Network: offline. Reload…
+
+17
+00:02:18,700 --> 00:02:24,800
+…and the lesson still opens. The service worker cached every file on the first visit — built for a phone with no data plan.
+
+18
+00:02:24,800 --> 00:02:28,700
+Press ? anytime for keyboard help. Every control has a visible label and a 44px+ target.
+
+19
+00:02:28,700 --> 00:02:33,100
+The About page states credits, AI assistance, and limits plainly.
+
+20
+00:02:33,100 --> 00:02:37,600
+[End] Built for AccessED Hacks 2026. Barrier removed: a dense page, no Wi-Fi, a shared phone. After: hear it, plain it, prove it — offline. By Mohammad Hoque · MIT licensed · Synthetic, original passages only.
+

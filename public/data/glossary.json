@@ -1,0 +1,947 @@
+{
+  "source": "Original plain-language definitions written for Scoop, AccessED Hacks 2026. Not copied from a commercial dictionary.",
+  "count": 131,
+  "entries": [
+    {
+      "head": "admit",
+      "aliases": [
+        "admitted",
+        "admission"
+      ],
+      "simpler": "let in",
+      "def": "To allow someone to enter a place or a country.",
+      "syllables": "ad-MIT",
+      "example": "Most people were admitted within hours."
+    },
+    {
+      "head": "agriculture",
+      "simpler": "farming",
+      "def": "The work of growing crops and raising animals for food.",
+      "syllables": "AG-ri-cul-ture"
+    },
+    {
+      "head": "alertness",
+      "simpler": "how awake someone is",
+      "def": "How awake, aware, and clear a person seems.",
+      "syllables": "a-LERT-ness"
+    },
+    {
+      "head": "axis",
+      "simpler": "center line",
+      "def": "An imaginary line a body turns around.",
+      "syllables": "AX-is",
+      "example": "Earth rotates on its axis."
+    },
+    {
+      "head": "bill",
+      "simpler": "proposed law",
+      "def": "A written proposal that may become a law if it passes the required steps.",
+      "syllables": "bill"
+    },
+    {
+      "head": "bulge",
+      "aliases": [
+        "bulges"
+      ],
+      "simpler": "swelled part",
+      "def": "A part that sticks out because something is pulling or pressing on it.",
+      "syllables": "bulge"
+    },
+    {
+      "head": "caregiver",
+      "aliases": [
+        "caregivers"
+      ],
+      "simpler": "person who helps",
+      "def": "A person who looks after someone who is sick, young, or needs support.",
+      "syllables": "CARE-giv-er"
+    },
+    {
+      "head": "chamber",
+      "simpler": "House or Senate",
+      "def": "One of the two main groups in Congress: the House of Representatives or the Senate.",
+      "syllables": "CHAM-ber"
+    },
+    {
+      "head": "chapter",
+      "simpler": "next part",
+      "def": "A section of a story or of a life.",
+      "syllables": "CHAP-ter"
+    },
+    {
+      "head": "chemical",
+      "simpler": "substance",
+      "def": "A substance made of matter that can cause a change in the body or in a material.",
+      "syllables": "CHEM-i-cal"
+    },
+    {
+      "head": "committee",
+      "simpler": "small working group",
+      "def": "A smaller group inside a legislature that studies bills on one subject.",
+      "syllables": "com-MIT-tee"
+    },
+    {
+      "head": "congress",
+      "simpler": "U.S. lawmakers",
+      "def": "The part of the U.S. government that writes and votes on federal laws.",
+      "syllables": "CON-gress"
+    },
+    {
+      "head": "constitution",
+      "simpler": "the country's rule book",
+      "def": "The fundamental written rules that organize a government and limit its power.",
+      "syllables": "con-sti-TU-tion"
+    },
+    {
+      "head": "contagious",
+      "simpler": "able to spread",
+      "def": "Able to pass from one person to another, as some illnesses can.",
+      "syllables": "con-TA-gious"
+    },
+    {
+      "head": "controlled",
+      "simpler": "kept in check",
+      "def": "Kept within planned limits, not left to run wild.",
+      "syllables": "con-TROLD"
+    },
+    {
+      "head": "cratered",
+      "simpler": "full of pits",
+      "def": "Covered with bowl-shaped holes made by impacts.",
+      "syllables": "CRAY-terd"
+    },
+    {
+      "head": "dangerous",
+      "simpler": "harmful",
+      "def": "Able to cause serious harm.",
+      "syllables": "DAN-ger-ous"
+    },
+    {
+      "head": "debate",
+      "simpler": "discuss and argue",
+      "def": "To discuss a proposal, often in public, before a vote.",
+      "syllables": "de-BATE"
+    },
+    {
+      "head": "delay",
+      "aliases": [
+        "delayed"
+      ],
+      "simpler": "wait or slowdown",
+      "def": "Extra time before something happens, or the act of slowing it down.",
+      "syllables": "de-LAY"
+    },
+    {
+      "head": "detect",
+      "aliases": [
+        "detects",
+        "detected"
+      ],
+      "simpler": "notice",
+      "def": "To notice or find something, often something small or hidden.",
+      "syllables": "de-TECT"
+    },
+    {
+      "head": "diagram",
+      "simpler": "labeled picture",
+      "def": "A drawing that shows how parts of a process or object fit together.",
+      "syllables": "DI-a-gram"
+    },
+    {
+      "head": "disease",
+      "simpler": "illness",
+      "def": "A condition that harms how the body or mind works.",
+      "syllables": "dis-EASE"
+    },
+    {
+      "head": "efficiently",
+      "simpler": "with less waste",
+      "def": "In a way that gets a good result without wasting time or energy.",
+      "syllables": "e-FISH-ent-ly"
+    },
+    {
+      "head": "emergency",
+      "simpler": "urgent crisis",
+      "def": "A serious situation that needs help right away.",
+      "syllables": "e-MER-gen-cy"
+    },
+    {
+      "head": "far side",
+      "aliases": [
+        "far-side"
+      ],
+      "simpler": "the hidden half",
+      "def": "The half of the Moon that faces away from Earth.",
+      "syllables": "far side"
+    },
+    {
+      "head": "fever",
+      "simpler": "higher body heat",
+      "def": "A rise in body temperature, often during an infection.",
+      "syllables": "FE-ver"
+    },
+    {
+      "head": "foreign affairs",
+      "simpler": "dealings with other countries",
+      "def": "A government's work with other nations.",
+      "syllables": "FOR-eign af-FAIRS"
+    },
+    {
+      "head": "gravity",
+      "simpler": "the pull of a mass",
+      "def": "The pull that masses, such as Earth, exert on other objects.",
+      "syllables": "GRAV-i-ty"
+    },
+    {
+      "head": "hemisphere",
+      "simpler": "half of a sphere",
+      "def": "Half of a ball-shaped body, such as a planet or moon.",
+      "syllables": "HEM-i-sphere"
+    },
+    {
+      "head": "hypothalamus",
+      "simpler": "brain's thermostat",
+      "def": "A small region of the brain that helps control temperature, hunger, and other basics.",
+      "syllables": "hy-po-THAL-a-mus"
+    },
+    {
+      "head": "illness",
+      "simpler": "sickness",
+      "def": "A state of being unwell in the body or mind.",
+      "syllables": "ILL-ness"
+    },
+    {
+      "head": "immune",
+      "simpler": "the body's defense",
+      "def": "Related to the body's system for fighting infection.",
+      "syllables": "im-MUNE"
+    },
+    {
+      "head": "infection",
+      "simpler": "germs in the body",
+      "def": "The state of having harmful germs growing in the body.",
+      "syllables": "in-FEC-tion"
+    },
+    {
+      "head": "inspection",
+      "simpler": "careful check",
+      "def": "A close look meant to find problems or decide if something passes a test.",
+      "syllables": "in-SPEC-tion"
+    },
+    {
+      "head": "interpreter",
+      "aliases": [
+        "interpreters"
+      ],
+      "simpler": "translator who speaks",
+      "def": "A person who changes spoken words from one language into another.",
+      "syllables": "in-TER-pre-ter"
+    },
+    {
+      "head": "introduce",
+      "aliases": [
+        "introduces",
+        "introduced"
+      ],
+      "simpler": "formally present",
+      "def": "To formally present a bill so the legislature can begin work on it.",
+      "syllables": "in-tro-DUCE"
+    },
+    {
+      "head": "judiciary",
+      "simpler": "the court system",
+      "def": "The branch of government made up of courts and judges.",
+      "syllables": "ju-DISH-ee-er-ee"
+    },
+    {
+      "head": "messenger",
+      "aliases": [
+        "messengers"
+      ],
+      "simpler": "signal-carrier",
+      "def": "Something that carries a signal or message from one place to another.",
+      "syllables": "MES-en-ger"
+    },
+    {
+      "head": "newcomer",
+      "simpler": "new arrival",
+      "def": "A person who has just arrived in a place.",
+      "syllables": "NEW-com-er"
+    },
+    {
+      "head": "orbit",
+      "simpler": "path around another body",
+      "def": "The path one body takes around another, such as the Moon around Earth.",
+      "syllables": "OR-bit"
+    },
+    {
+      "head": "pathogen",
+      "aliases": [
+        "pathogens"
+      ],
+      "simpler": "germ",
+      "def": "A germ, such as a bacterium or virus, that can cause disease.",
+      "syllables": "PATH-o-gen"
+    },
+    {
+      "head": "permanently",
+      "simpler": "forever",
+      "def": "In a way that is meant to last and not change.",
+      "syllables": "PER-ma-nent-ly"
+    },
+    {
+      "head": "president",
+      "simpler": "U.S. head of government",
+      "def": "The elected head of the U.S. executive branch, who can sign or veto bills.",
+      "syllables": "PRES-i-dent"
+    },
+    {
+      "head": "proposal",
+      "simpler": "suggested plan",
+      "def": "An idea offered for others to consider or vote on.",
+      "syllables": "pro-PO-sal"
+    },
+    {
+      "head": "region",
+      "simpler": "area",
+      "def": "A part of a larger place, such as a part of the brain or a part of a country.",
+      "syllables": "RE-gion"
+    },
+    {
+      "head": "rotate",
+      "aliases": [
+        "rotates",
+        "rotated",
+        "rotation"
+      ],
+      "simpler": "turn",
+      "def": "To turn around a center line, or axis.",
+      "syllables": "RO-tate"
+    },
+    {
+      "head": "solar system",
+      "simpler": "the Sun and its worlds",
+      "def": "The Sun and the planets, moons, and other bodies that travel around it.",
+      "syllables": "SO-lar SIS-tem"
+    },
+    {
+      "head": "spacecraft",
+      "simpler": "space vehicle",
+      "def": "A vehicle designed to travel beyond Earth's atmosphere.",
+      "syllables": "SPACE-craft"
+    },
+    {
+      "head": "specialize",
+      "aliases": [
+        "specializes",
+        "specialized"
+      ],
+      "simpler": "focus on one subject",
+      "def": "To focus on one kind of work or one subject.",
+      "syllables": "SPE-cial-ize"
+    },
+    {
+      "head": "spin",
+      "simpler": "turning motion",
+      "def": "The turning of a body around its own axis.",
+      "syllables": "spin"
+    },
+    {
+      "head": "testimony",
+      "simpler": "spoken evidence",
+      "def": "Spoken or written statements given to help a committee or court understand an issue.",
+      "syllables": "TES-ti-mo-ny"
+    },
+    {
+      "head": "thermostat",
+      "simpler": "temperature setter",
+      "def": "A device or, in the body, a control that keeps temperature near a set point.",
+      "syllables": "THER-mo-stat"
+    },
+    {
+      "head": "tidal locking",
+      "aliases": [
+        "tidal-locking"
+      ],
+      "simpler": "matched turning and orbit",
+      "def": "When a moon turns once in the same time it takes to go around its planet, so one face stays pointed inward.",
+      "syllables": "TI-dal LOCK-ing"
+    },
+    {
+      "head": "tidal",
+      "simpler": "caused by gravity's pull",
+      "def": "Related to the stretching pull that one large body exerts on another.",
+      "syllables": "TI-dal"
+    },
+    {
+      "head": "torque",
+      "simpler": "a twist",
+      "def": "A turning force that can speed up or slow down a spin.",
+      "syllables": "torque"
+    },
+    {
+      "head": "veto",
+      "simpler": "reject a bill",
+      "def": "A president's official refusal to sign a bill, which can stop it unless Congress overrides it.",
+      "syllables": "VE-to"
+    },
+    {
+      "head": "analyze",
+      "aliases": [
+        "analysed",
+        "analyzes",
+        "analyzed"
+      ],
+      "simpler": "look at closely",
+      "def": "To study something carefully by looking at its parts.",
+      "syllables": "AN-a-lyze"
+    },
+    {
+      "head": "approach",
+      "simpler": "way of working",
+      "def": "A way of starting or handling a task.",
+      "syllables": "ap-PROACH"
+    },
+    {
+      "head": "assess",
+      "aliases": [
+        "assesses",
+        "assessed"
+      ],
+      "simpler": "judge",
+      "def": "To judge the quality, size, or importance of something.",
+      "syllables": "as-SESS"
+    },
+    {
+      "head": "assume",
+      "aliases": [
+        "assumes",
+        "assumed"
+      ],
+      "simpler": "take as true",
+      "def": "To treat something as true without proving it first.",
+      "syllables": "as-SUME"
+    },
+    {
+      "head": "authority",
+      "simpler": "the right to decide",
+      "def": "The right or power to make decisions or to be believed.",
+      "syllables": "au-THOR-i-ty"
+    },
+    {
+      "head": "available",
+      "simpler": "ready to use",
+      "def": "Able to be used or reached.",
+      "syllables": "a-VAIL-a-ble"
+    },
+    {
+      "head": "benefit",
+      "simpler": "help or gain",
+      "def": "A helpful result or advantage.",
+      "syllables": "BEN-e-fit"
+    },
+    {
+      "head": "concept",
+      "simpler": "idea",
+      "def": "A general idea that helps you understand something.",
+      "syllables": "CON-cept"
+    },
+    {
+      "head": "consequence",
+      "aliases": [
+        "consequences"
+      ],
+      "simpler": "result",
+      "def": "Something that happens because of an earlier action or cause.",
+      "syllables": "CON-se-quence"
+    },
+    {
+      "head": "context",
+      "simpler": "the surrounding situation",
+      "def": "The surrounding facts that help you understand a word, event, or idea.",
+      "syllables": "CON-text"
+    },
+    {
+      "head": "contrast",
+      "simpler": "show differences",
+      "def": "To show how two things are different.",
+      "syllables": "CON-trast"
+    },
+    {
+      "head": "define",
+      "aliases": [
+        "defines",
+        "defined"
+      ],
+      "simpler": "say what it means",
+      "def": "To explain the meaning of a word or idea clearly.",
+      "syllables": "de-FINE"
+    },
+    {
+      "head": "derive",
+      "aliases": [
+        "derives",
+        "derived"
+      ],
+      "simpler": "come from",
+      "def": "To come from a source, or to get a result from it.",
+      "syllables": "de-RIVE"
+    },
+    {
+      "head": "distinct",
+      "simpler": "clearly different",
+      "def": "Clearly different from something else.",
+      "syllables": "dis-TINCT"
+    },
+    {
+      "head": "economy",
+      "simpler": "system of money and work",
+      "def": "The system of making, buying, and selling goods and work in a place.",
+      "syllables": "e-CON-o-my"
+    },
+    {
+      "head": "environment",
+      "simpler": "surroundings",
+      "def": "The natural or social surroundings that affect a person or living thing.",
+      "syllables": "en-VI-ron-ment"
+    },
+    {
+      "head": "establish",
+      "aliases": [
+        "establishes",
+        "established"
+      ],
+      "simpler": "set up",
+      "def": "To set something up so that it will last.",
+      "syllables": "es-TAB-lish"
+    },
+    {
+      "head": "estimate",
+      "aliases": [
+        "estimates",
+        "estimated"
+      ],
+      "simpler": "roughly calculate",
+      "def": "To make a careful guess about a number or amount.",
+      "syllables": "ES-ti-mate"
+    },
+    {
+      "head": "evaluate",
+      "aliases": [
+        "evaluates",
+        "evaluated"
+      ],
+      "simpler": "judge the value",
+      "def": "To judge how good, useful, or important something is.",
+      "syllables": "e-VAL-u-ate"
+    },
+    {
+      "head": "evident",
+      "simpler": "easy to see",
+      "def": "Easy to see or understand from the facts.",
+      "syllables": "EV-i-dent"
+    },
+    {
+      "head": "factor",
+      "simpler": "one cause or part",
+      "def": "One of the things that helps cause a result.",
+      "syllables": "FAC-tor"
+    },
+    {
+      "head": "function",
+      "simpler": "job or purpose",
+      "def": "The job something is meant to do.",
+      "syllables": "FUNC-tion"
+    },
+    {
+      "head": "identify",
+      "aliases": [
+        "identifies",
+        "identified"
+      ],
+      "simpler": "name or recognize",
+      "def": "To recognize something and say what it is.",
+      "syllables": "i-DEN-ti-fy"
+    },
+    {
+      "head": "impact",
+      "simpler": "effect",
+      "def": "A strong effect on a person, place, or system.",
+      "syllables": "IM-pact"
+    },
+    {
+      "head": "indicate",
+      "aliases": [
+        "indicates",
+        "indicated"
+      ],
+      "simpler": "show or point to",
+      "def": "To show or point to a fact.",
+      "syllables": "IN-di-cate"
+    },
+    {
+      "head": "individual",
+      "simpler": "single person",
+      "def": "One person, considered separately from a group.",
+      "syllables": "in-di-VID-u-al"
+    },
+    {
+      "head": "interpret",
+      "aliases": [
+        "interprets",
+        "interpreted"
+      ],
+      "simpler": "explain the meaning",
+      "def": "To explain what something means.",
+      "syllables": "in-TER-pret"
+    },
+    {
+      "head": "involve",
+      "aliases": [
+        "involves",
+        "involved"
+      ],
+      "simpler": "include",
+      "def": "To include someone or something as a necessary part.",
+      "syllables": "in-VOLVE"
+    },
+    {
+      "head": "issue",
+      "simpler": "problem or topic",
+      "def": "An important problem or topic people are discussing.",
+      "syllables": "ISH-ue"
+    },
+    {
+      "head": "labor",
+      "simpler": "work",
+      "def": "Work, especially physical work or work done for pay.",
+      "syllables": "LA-bor"
+    },
+    {
+      "head": "legal",
+      "simpler": "about the law",
+      "def": "Related to the law, or allowed by the law.",
+      "syllables": "LE-gal"
+    },
+    {
+      "head": "legislate",
+      "aliases": [
+        "legislates",
+        "legislated",
+        "legislation"
+      ],
+      "simpler": "make laws",
+      "def": "To make or pass laws.",
+      "syllables": "LEG-is-late"
+    },
+    {
+      "head": "major",
+      "simpler": "main or large",
+      "def": "Large, important, or main.",
+      "syllables": "MA-jor"
+    },
+    {
+      "head": "method",
+      "simpler": "way of doing it",
+      "def": "A planned way of doing a task.",
+      "syllables": "METH-od"
+    },
+    {
+      "head": "occur",
+      "aliases": [
+        "occurs",
+        "occurred"
+      ],
+      "simpler": "happen",
+      "def": "To happen, or to take place at a certain time.",
+      "syllables": "oc-CUR"
+    },
+    {
+      "head": "outcome",
+      "simpler": "result",
+      "def": "The result at the end of a process.",
+      "syllables": "OUT-come"
+    },
+    {
+      "head": "percent",
+      "simpler": "parts per hundred",
+      "def": "A number out of every hundred.",
+      "syllables": "per-CENT"
+    },
+    {
+      "head": "period",
+      "simpler": "stretch of time",
+      "def": "A length of time with a beginning and an end.",
+      "syllables": "PE-ri-od"
+    },
+    {
+      "head": "policy",
+      "simpler": "official plan",
+      "def": "An official plan or set of rules for how to act.",
+      "syllables": "POL-i-cy"
+    },
+    {
+      "head": "principle",
+      "simpler": "basic rule",
+      "def": "A basic rule or belief that guides action.",
+      "syllables": "PRIN-ci-ple"
+    },
+    {
+      "head": "process",
+      "simpler": "series of steps",
+      "def": "A series of steps that lead to a result.",
+      "syllables": "PRO-cess"
+    },
+    {
+      "head": "require",
+      "aliases": [
+        "requires",
+        "required"
+      ],
+      "simpler": "need",
+      "def": "To need something as a necessary condition.",
+      "syllables": "re-QUIRE"
+    },
+    {
+      "head": "research",
+      "simpler": "careful study",
+      "def": "Careful study to find out facts or answer a question.",
+      "syllables": "RE-search"
+    },
+    {
+      "head": "respond",
+      "aliases": [
+        "responds",
+        "responded"
+      ],
+      "simpler": "react or answer",
+      "def": "To react or to give an answer.",
+      "syllables": "re-SPOND"
+    },
+    {
+      "head": "role",
+      "simpler": "part someone plays",
+      "def": "The part a person or thing plays in a process or group.",
+      "syllables": "role"
+    },
+    {
+      "head": "section",
+      "simpler": "part",
+      "def": "One part of a larger whole.",
+      "syllables": "SEC-tion"
+    },
+    {
+      "head": "significant",
+      "simpler": "important",
+      "def": "Large enough or important enough to matter.",
+      "syllables": "sig-NIF-i-cant"
+    },
+    {
+      "head": "similar",
+      "simpler": "almost the same",
+      "def": "Almost the same, or alike in some ways.",
+      "syllables": "SIM-i-lar"
+    },
+    {
+      "head": "source",
+      "simpler": "where it comes from",
+      "def": "The place, person, or document something comes from.",
+      "syllables": "source"
+    },
+    {
+      "head": "specific",
+      "simpler": "exact and particular",
+      "def": "Exact, particular, and not general.",
+      "syllables": "spe-CIF-ic"
+    },
+    {
+      "head": "structure",
+      "simpler": "how it is built",
+      "def": "The way the parts of something are arranged and held together.",
+      "syllables": "STRUC-ture"
+    },
+    {
+      "head": "theory",
+      "simpler": "tested explanation",
+      "def": "A well-tested explanation of how something in the world works.",
+      "syllables": "THE-o-ry"
+    },
+    {
+      "head": "vary",
+      "aliases": [
+        "varies",
+        "varied"
+      ],
+      "simpler": "change or differ",
+      "def": "To change, or to be different from one case to another.",
+      "syllables": "VAIR-ee"
+    },
+    {
+      "head": "complex",
+      "simpler": "made of many parts",
+      "def": "Made of many connected parts and not simple to understand.",
+      "syllables": "COM-plex"
+    },
+    {
+      "head": "conclude",
+      "aliases": [
+        "concludes",
+        "concluded"
+      ],
+      "simpler": "decide after evidence",
+      "def": "To decide something after looking at the evidence, or to bring something to an end.",
+      "syllables": "con-CLUDE"
+    },
+    {
+      "head": "conduct",
+      "aliases": [
+        "conducts",
+        "conducted"
+      ],
+      "simpler": "carry out",
+      "def": "To carry out an activity, such as a study or an inspection.",
+      "syllables": "con-DUCT"
+    },
+    {
+      "head": "feature",
+      "simpler": "notable part",
+      "def": "An important or noticeable part of something.",
+      "syllables": "FEA-ture"
+    },
+    {
+      "head": "focus",
+      "simpler": "center of attention",
+      "def": "The center of attention, or the act of paying close attention.",
+      "syllables": "FO-cus"
+    },
+    {
+      "head": "maintain",
+      "aliases": [
+        "maintains",
+        "maintained"
+      ],
+      "simpler": "keep up",
+      "def": "To keep something going or in good condition.",
+      "syllables": "main-TAIN"
+    },
+    {
+      "head": "obtain",
+      "aliases": [
+        "obtains",
+        "obtained"
+      ],
+      "simpler": "get",
+      "def": "To get something, often by effort.",
+      "syllables": "ob-TAIN"
+    },
+    {
+      "head": "participate",
+      "aliases": [
+        "participates",
+        "participated"
+      ],
+      "simpler": "take part",
+      "def": "To take part in an activity.",
+      "syllables": "par-TIC-i-pate"
+    },
+    {
+      "head": "previous",
+      "simpler": "earlier",
+      "def": "Coming before in time.",
+      "syllables": "PRE-vi-ous"
+    },
+    {
+      "head": "primary",
+      "simpler": "main or first",
+      "def": "First, main, or most important.",
+      "syllables": "PRI-ma-ry"
+    },
+    {
+      "head": "range",
+      "simpler": "span from low to high",
+      "def": "The span between a low point and a high point, or a set of different things.",
+      "syllables": "range"
+    },
+    {
+      "head": "relevant",
+      "simpler": "connected to the point",
+      "def": "Connected to the question or task at hand.",
+      "syllables": "REL-e-vant"
+    },
+    {
+      "head": "resource",
+      "aliases": [
+        "resources"
+      ],
+      "simpler": "useful supply",
+      "def": "Something useful that a person or group can use, such as money, time, or materials.",
+      "syllables": "RE-source"
+    },
+    {
+      "head": "restrict",
+      "aliases": [
+        "restricts",
+        "restricted"
+      ],
+      "simpler": "limit",
+      "def": "To put limits on what someone can do.",
+      "syllables": "re-STRICT"
+    },
+    {
+      "head": "select",
+      "aliases": [
+        "selects",
+        "selected"
+      ],
+      "simpler": "choose",
+      "def": "To choose from a group.",
+      "syllables": "se-LECT"
+    },
+    {
+      "head": "strategy",
+      "simpler": "plan of action",
+      "def": "A plan for reaching a goal.",
+      "syllables": "STRAT-e-gy"
+    },
+    {
+      "head": "text",
+      "simpler": "written passage",
+      "def": "A written passage, such as a page assigned for class.",
+      "syllables": "text"
+    },
+    {
+      "head": "tradition",
+      "simpler": "long-held custom",
+      "def": "A custom or belief handed down over a long time.",
+      "syllables": "tra-DI-tion"
+    },
+    {
+      "head": "transfer",
+      "aliases": [
+        "transfers",
+        "transferred"
+      ],
+      "simpler": "move from one place to another",
+      "def": "To move something from one place, person, or form to another.",
+      "syllables": "TRANS-fer"
+    },
+    {
+      "head": "volume",
+      "simpler": "amount of space or sound",
+      "def": "The amount of space something takes up, or how loud a sound is.",
+      "syllables": "VOL-ume"
+    },
+    {
+      "head": "area",
+      "simpler": "place or field",
+      "def": "A place, or a field of study.",
+      "syllables": "AIR-ee-a"
+    },
+    {
+      "head": "available evidence",
+      "simpler": "facts you can use",
+      "def": "The facts and sources you can actually look at.",
+      "syllables": "a-VAIL-a-ble EV-i-dence"
+    }
+  ]
+}

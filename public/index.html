@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#FBF3E6" />
+    <meta
+      name="description"
+      content="Scoop turns a dense assigned page into scoops you can hear, simplify, and practice — offline, on a shared phone."
+    />
+    <title>Scoop — the assigned page, one breath at a time</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="backdrop" aria-hidden="true"></canvas>
+    <a class="skip" href="#main">Skip to main content</a>
+
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="#home" id="brand-link">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 32" width="48" height="32" focusable="false">
+              <path d="M6 10h36" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+              <path d="M8 14 C 24 30, 24 30, 40 14" fill="none" stroke="#C45C12" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-type">
+            <span class="brand-name">Scoop</span>
+            <span class="brand-tag">Read in breaths</span>
+          </span>
+        </a>
+
+        <p id="offline-pill" class="pill" data-state="checking">Checking offline ready…</p>
+
+        <div class="tools" role="toolbar" aria-label="Reading preferences">
+          <button type="button" class="tool" id="font-btn" aria-label="Text size, medium" title="Text size">Size</button>
+          <button type="button" class="tool" id="contrast-btn" aria-pressed="false" title="High contrast">Contrast</button>
+          <button type="button" class="tool" id="space-btn" aria-pressed="false" title="Extra spacing">Space</button>
+          <button type="button" class="tool" id="motion-btn" aria-pressed="false" title="Reduce motion">Motion</button>
+          <button type="button" class="tool" id="mute-btn" aria-pressed="false" title="Mute sounds">Sound on</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="view-home" class="view is-on" aria-labelledby="hero-title">
+        <div class="hero">
+          <p class="eyebrow">For the homework minute on a shared phone</p>
+          <h1 id="hero-title">The assigned page, one breath at a time.</h1>
+          <p class="lead">
+            A dense paragraph can stop a student who is still learning English, who has dyslexia, or who only has
+            fifteen minutes on the family phone — often with no Wi-Fi. Scoop breaks the page into teacher-style
+            phrase scoops you can hear, open in plain language, and practice, without an account and without a
+            network after the page first loads.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#lessons">Open a lesson</a>
+            <a class="btn ghost" href="#paste">Paste a page</a>
+          </div>
+        </div>
+
+        <ol class="steps" aria-label="How Scoop works">
+          <li>
+            <span class="step-num">1</span>
+            <h2>Scoop the line</h2>
+            <p>Long sentences are split into breath-sized phrases, the way a teacher underlines a page with a U-shaped scoop.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h2>Hear it, then plain it</h2>
+            <p>Hear the current scoop out loud, tap any academic word for a short definition, or reveal a plain-language line.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h2>Prove it from the page</h2>
+            <p>Answer text-dependent questions with the passage still in view, then copy a trail of what was still hard.</p>
+          </li>
+        </ol>
+
+        <section id="lessons" class="lessons" aria-labelledby="lessons-title">
+          <div class="section-head">
+            <h2 id="lessons-title">Four pages, ready to try</h2>
+            <p>Original classroom passages. No private student records. Each one takes about twelve minutes.</p>
+          </div>
+          <div id="lesson-grid" class="lesson-grid"></div>
+        </section>
+
+        <section id="paste" class="paste-cta" aria-labelledby="paste-title">
+          <h2 id="paste-title">Or paste the page that is due tonight</h2>
+          <p>
+            Scoop will break it into phrases and offer glossary help. That help is not a full rewrite — the four
+            bundled lessons have human plain-language lines and practice questions.
+          </p>
+          <button type="button" class="btn primary" id="paste-open">Paste a page</button>
+        </section>
+      </section>
+
+      <section id="view-lesson" class="view" hidden aria-labelledby="lesson-title">
+        <div class="lesson-bar">
+          <button type="button" class="btn ghost" id="back-home">All lessons</button>
+          <div class="lesson-meta">
+            <p id="lesson-kicker" class="eyebrow"></p>
+            <h1 id="lesson-title"></h1>
+          </div>
+          <p id="lesson-progress" class="progress" aria-live="polite"></p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Lesson steps" id="lesson-tabs">
+          <button type="button" role="tab" id="tab-read" aria-selected="true" aria-controls="panel-read" data-tab="read">Read</button>
+          <button type="button" role="tab" id="tab-practice" aria-selected="false" aria-controls="panel-practice" data-tab="practice">Practice</button>
+          <button type="button" role="tab" id="tab-trail" aria-selected="false" aria-controls="panel-trail" data-tab="trail">Trail</button>
+        </div>
+
+        <div id="panel-read" class="panel is-on" role="tabpanel" aria-labelledby="tab-read">
+          <div class="reader">
+            <article id="paper" class="paper" aria-label="Scooped passage">
+              <ol id="scoop-list" class="scoop-list"></ol>
+            </article>
+            <aside id="word-panel" class="word-panel" hidden></aside>
+          </div>
+          <div id="plain-line" class="plain-line" hidden></div>
+          <div class="dock" id="reader-dock">
+            <button type="button" class="btn ghost" id="prev-btn"><span class="wide-label">Previous scoop</span><span class="narrow-label">Prev</span></button>
+            <button type="button" class="btn primary" id="hear-btn"><span class="wide-label">Hear scoop</span><span class="narrow-label">Hear</span></button>
+            <button type="button" class="btn ghost" id="plain-btn" aria-pressed="false"><span class="wide-label">Show plain line</span><span class="narrow-label">Plain</span></button>
+            <button type="button" class="btn ghost" id="hard-btn" aria-pressed="false"><span class="wide-label">Mark as still hard</span><span class="narrow-label">Hard</span></button>
+            <button type="button" class="btn ghost" id="next-btn"><span class="wide-label">Next scoop</span><span class="narrow-label">Next</span></button>
+          </div>
+          <p class="keys-hint" id="keys-hint">
+            Keyboard: Left and Right move scoops. Space hears the line. P shows the plain line. H marks it hard. ? opens this help.
+          </p>
+        </div>
+
+        <div id="panel-practice" class="panel" role="tabpanel" aria-labelledby="tab-practice" hidden>
+          <div id="practice-panel" class="practice-panel"></div>
+        </div>
+
+        <div id="panel-trail" class="panel" role="tabpanel" aria-labelledby="tab-trail" hidden>
+          <div id="trail-panel" class="trail-panel"></div>
+        </div>
+      </section>
+
+      <section id="view-paste" class="view" hidden aria-labelledby="paste-view-title">
+        <div class="paste-view">
+          <button type="button" class="btn ghost" id="paste-back">All lessons</button>
+          <h1 id="paste-view-title">Paste the assigned page</h1>
+          <p class="lead">
+            Type or paste a passage. Work stays on this device. Scoop will phrase it and offer glossary help —
+            clearly labeled, not a full rewrite.
+          </p>
+          <label class="sr-only" for="paste-text">Assigned passage</label>
+          <textarea id="paste-text" rows="5" maxlength="8000" placeholder="Paste the paragraph that is due tonight…"></textarea>
+          <div class="hero-actions">
+            <button type="button" class="btn primary" id="paste-scoop">Scoop this page</button>
+            <label class="btn ghost file-btn">
+              Import lesson JSON
+              <input id="paste-import" type="file" accept="application/json,.json" />
+            </label>
+          </div>
+          <p id="paste-meta" class="paste-meta" aria-live="polite"></p>
+          <div id="paste-preview" class="paste-preview" hidden></div>
+        </div>
+      </section>
+
+      <section id="view-about" class="view" hidden aria-labelledby="about-title">
+        <div class="about">
+          <h1 id="about-title">About Scoop</h1>
+          <div id="about-body"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>
+        Scoop is a free prototype for AccessED Hacks 2026. Built by Mohammad Hoque. Nothing you type is uploaded.
+        <a href="#about" id="about-link">Credits, limits, and how to try it</a>.
+      </p>
+    </footer>
+
+    <div id="help-dialog" class="dialog" hidden role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <div class="dialog-card">
+        <h2 id="help-title">Keyboard and reading help</h2>
+        <ul>
+          <li><kbd>←</kbd> <kbd>→</kbd> or <kbd>J</kbd> <kbd>K</kbd> — previous or next scoop</li>
+          <li><kbd>Space</kbd> or <kbd>Enter</kbd> — hear the current scoop</li>
+          <li><kbd>P</kbd> — show or hide the plain-language line</li>
+          <li><kbd>H</kbd> — mark the scoop as still hard</li>
+          <li><kbd>Esc</kbd> — close a word card or this help</li>
+        </ul>
+        <button type="button" class="btn primary" id="help-close">Close help</button>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
